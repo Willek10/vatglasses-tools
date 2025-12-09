@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VatGlasses Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Vatglasses Tools</h1>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Coordinates Intersection</a></li>
+            <li><a href="ownership.html">ESE Ownership</a></li>
+            <li><a href="coords.html">Coordinates converter</a></li>
+            <li><a href="colours.html">Colours</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h3>Simple Coordinates Converter</h3>
+
+        <label for="formatSelect" class="output">Output format:</label>
+        <select name="formatSelect" id="formatSelect" style="margin-left: 5px; margin-bottom: 7px;">
+            <option value="VatGlasses">VatGlasses</option>
+            <option value="GNG">GNG</option>
+            <option value="Decimal">Decimal</option>
+            <option value="ESE">ESE</option>
+        </select><br>
+
+        <button onclick="copyCoordOuput()" id="copyCoordButton" style="position: fixed; left: 433px; top: 230px; display: none;">Copy Output</button>
+
+        <textarea name="inputCoord" id="inputCoord" class="coordField" cols="50" rows="40"></textarea>
+        <textarea name="outputCoord" id="outputCoord" class="coordField" cols="50" rows="40" disabled></textarea>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

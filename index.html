@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VatGlasses Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Vatglasses Tools</h1>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Coordinates Intersection</a></li>
+            <li><a href="ownership.html">ESE Ownership</a></li>
+            <li><a href="coords.html">Coordinates converter</a></li>
+            <li><a href="colours.html">Colours</a></li>
+        </ul>
+    </nav>
+
+    <main>
+    <h3>Coordinates Intersection Tool</h3>
+
+    <p class="output">Enter coordinates as lat, lon (decimal degrees)</p>
+
+    <input type="text" id="coord1" name="line11" class="inputTextBox">
+    <label for="line11">Line 1 - Coord A</label><br>
+
+    <input type="text" id="coord2" name="line12" class="inputTextBox">
+    <label for="line12">Line 1 - Coord B</label><br><br>
+
+    <input type="text" id="coord3" name="line21" class="inputTextBox">
+    <label for="line21">Line 2 - Coord A</label><br>
+
+    <input type="text" id="coord4" name="line22" class="inputTextBox">
+    <label for="line22">Line 2 - Coord B</label><br>
+
+    <button id="interButton" class="inputTextBox">Submit</button>
+
+    <p id="intersection" class="output"></p><br>
+    <button onclick="copyInter()" id="copyInterButton" style="position: fixed; top: 430px; left: 20px; display: none;">Copy</button>
+    <p id="copyTextMsgInter" class="alertTxt"></p>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

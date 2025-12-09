@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VatGlasses Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Vatglasses Tools</h1>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Coordinates Intersection</a></li>
+            <li><a href="ownership.html">ESE Ownership</a></li>
+            <li><a href="coords.html">Coordinates converter</a></li>
+            <li><a href="colours.html">Colours</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h3>Colour Generator</h3>
+        
+        <label>
+            <input type="radio" name="color" id="colourSelect" value="random" style="margin-left: 20px;">
+            Random
+        </label>
+        <label>
+            <input type="radio" name="color" id="colourSelect" value="red">
+            Red
+        </label>
+        <label>
+            <input type="radio" name="color" id="colourSelect" value="blue">
+            Blue
+        </label>
+        <label>
+            <input type="radio" name="color" id="colourSelect" value="green">
+            Green
+        </label><br><br>
+        <button id="colourBtn" class="inputTextBox">Generate colour</button>
+        <p id="outputColour" class="output"></p>
+        <div id="colourPreview" class="output" style="margin-left: 20px;"></div><br>
+        <button onclick="copyColour()" id="copyButton" style="position: fixed; top: 450px; left: 20px; display: none;">Copy</button>
+        <p id="copyTextMsg" class="alertTxt"></p>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
